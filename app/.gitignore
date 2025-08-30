@@ -1,0 +1,34 @@
+# Android/Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local config
+/local.properties
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore and signing files
+*.jks
+*.keystore
+app/*.jks
+app/*.keystore
+
+# Captures, logs, OS
+captures/
+*.log
+.DS_Store
+
+# NDK / C++
+.externalNativeBuild
+.cxx
+
+# Others
+*.apk
+*.ap_
+*.aab
